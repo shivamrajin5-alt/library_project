@@ -1,0 +1,136 @@
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 25px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 70px;
+}
+body {
+    margin: 0;
+}
+.logo span {
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:#1e3a5f ;
+    letter-spacing: 1px;
+}
+.logo img {
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    background-color: rgb(247, 251, 255);
+     z-index: 100;
+}
+nav {
+         
+         font-size: larger;
+         text-transform: capitalize;
+         padding: 10px;
+         
+     }
+     nav a {
+    
+        padding: 10px 10px;
+        margin: 15px;
+        color:rgb(23, 104, 255);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-decoration:none;
+        transition: 0.3s;
+     }
+     nav a:hover{
+        color: rgb(20, 36, 124);
+        text-decoration: underline;
+    
+     }
+     #home {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('./home_img.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    padding: 20px 30px;
+    color: white;
+}
+.para{
+     font-size: x-large;
+     margin: 10px;
+     padding: 10px 10px;
+}
+.para em{
+    color: #fff787;
+    font-weight: bold;
+}
+.para h1{
+    
+    padding: 5px;
+    font-style: oblique;
+    color: rgb(255, 255, 193);
+}
+.para p{
+    word-spacing: 5px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: 10px;
+}
+.slot {
+    display: flex;
+    gap: 50px;
+    margin-top: 70px;
+}
+
+.slot a {
+    padding: 15px 30px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.slot a:first-child {
+    background-color: #d4a017;
+    color: white;
+}
+
+.slot a:last-child {
+    border: 2px solid white;
+    color: white;
+} 
+.slot a:last-child:hover{
+    background-color: white;
+    color: black;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+.slot a:first-child:hover{
+    background-color: #a0760b;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+.points{
+    display: flex;
+    gap: 35px;
+    margin: 15px 30px;
+    margin-top: 30px;
+    font-size: larger;
+    color: #fff787;
+    align-items: center;
+}
+.a {
+    text-align: center;
+}
+.a strong{
+    font-size: larger;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding: 10px 10px;
+    margin: 20px 10px;
+}
+.a span{
+    color: white;
+    margin: 10px;
+}
