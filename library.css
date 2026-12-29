@@ -328,7 +328,7 @@ animation-range: entry 0% entry 50%;
     flex-wrap: wrap;
        animation: fadeUp linear both;
 animation-timeline: view();
-animation-range: entry 0% entry 60%;
+animation-range: entry 0% entry 20%;
 }
 .book {
     text-align: center;
