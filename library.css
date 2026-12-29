@@ -134,3 +134,113 @@ nav {
     color: white;
     margin: 10px;
 }
+.about{
+ text-align: center;
+ font-size: larger;
+ padding-top: 20px;
+ background-color: rgb(227, 232, 238);
+}
+.about b{
+    font-size: larger;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding: 20px 10px;
+    margin: 30px 20px;
+    animation: fadeUp linear both;
+animation-timeline: view();
+animation-range: entry 0% entry 130%;
+}
+.about h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #0b1ba8;
+    font-size: xx-large;
+    text-decoration: underline;
+    padding: 10px 10px;
+    animation: fadeUp linear both;
+animation-timeline: view();
+animation-range: entry 0% entry 130%;
+}
+.about img{
+    width: 500px;
+    height: 400px;
+    border-radius: 10px;
+    margin: 20px 20px;
+    animation: fadeUp linear both;
+animation-timeline: view();
+animation-range: entry 0% entry 120%;
+}
+.line{
+    align-items: center;
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+}
+.line1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: larger;
+    padding: 10px 10px;
+    margin: 20px 20px;
+    word-spacing: 5px;
+    text-align:left;
+    animation: fadeUp linear both;
+animation-timeline: view();
+animation-range: entry 0% entry 120%;
+}
+.trust{
+    display:block;
+    background-color: rgb(17, 59, 110);
+    padding: 10px;
+    text-align: center;
+    font-size: larger;
+    animation: fadeUp linear both;
+animation-timeline: view();
+animation-range: entry 0% entry 130%;
+    
+}
+.trust p{
+   color: rgb(243, 240, 70);
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   text-decoration: underline;
+}
+.b{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff787;
+    display:inline-block;
+    padding: 10px 10px;
+    margin: 5px 41px;
+}
+.call{
+    display:flex;
+    padding: 20px;
+    justify-content:flex-start;
+    margin: 5px 5px;
+}
+.call a{
+    background-color: #d4a017;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.b strong{
+    font-size: larger;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    padding: 10px 10px;
+    margin: 20px 10px;
+}
+.call a:hover{
+    background-color: #a0760b;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
