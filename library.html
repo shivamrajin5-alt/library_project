@@ -20,6 +20,7 @@
             <a href="#books">Books</a>
             <a href="#issue">Issue Books</a>
             <a href="#contact">Contact</a>
+            <a class="signin" href="./login_page.html">Sign In</a>
         </nav>
     </header>
     <main>
@@ -178,7 +179,7 @@
                     <a class="issue-btn" href="#issue">Issue Book</a>
                     <a class="details-btn" href="#">More Details</a>
                 </div>
-                  <div class="book">
+                <div class="book">
                     <img src="./book8.png" alt="book1" height="200">
                     <p class="category">Academic</p>
                     <h3><b>Biology Class 11</b></h3>
@@ -187,7 +188,7 @@
                     <a class="issue-btn" href="#issue">Issue Book</a>
                     <a class="details-btn" href="#">More Details</a>
                 </div>
-                     <div class="book">
+                <div class="book">
                     <img src="./book9.png" alt="book1" height="200">
                     <p class="category">Academic</p>
                     <h3><b>Mathematics Class XII</b></h3>
@@ -196,7 +197,7 @@
                     <a class="issue-btn" href="#issue">Issue Book</a>
                     <a class="details-btn" href="#">More Details</a>
                 </div>
-                  <div class="book">
+                <div class="book">
                     <img src="./book10.png" alt="book1" height="200">
                     <p class="category">Competitive</p>
                     <h3><b>Lucent General Knowledge</b></h3>
@@ -205,7 +206,7 @@
                     <a class="issue-btn" href="#issue">Issue Book</a>
                     <a class="details-btn" href="#">More Details</a>
                 </div>
-                 <div class="book">
+                <div class="book">
                     <img src="./book11.png" alt="book1" height="200">
                     <p class="category">Fiction</p>
                     <h3><b>The Great Gatsby</b></h3>
@@ -214,7 +215,7 @@
                     <a class="issue-btn" href="#issue">Issue Book</a>
                     <a class="details-btn" href="#">More Details</a>
                 </div>
-                   <div class="book">
+                <div class="book">
                     <img src="./book12.png" alt="book1" height="200">
                     <p class="category">Non-Fiction</p>
                     <h3><b>Rich Dad Poor Dad</b></h3>
@@ -228,7 +229,163 @@
                 <a href="#">View More Books</a>
             </div>
         </section>
+        <section id="issue">
+            <div class="page-title">
+                <p>Issue your Book</p>
+                <h2>A book is a dream that you hold in your hand.</h2>
+            </div>
+            <div class="strip">
+                <h3>How To Issue A Book</h3>
+                <p>Follow these simple steps to issue a book from our library:</p>
+                <ol>
+                    <li><b>Choose Your Book</b> — Pick your favourite from the shelf above</li>
+                    <li><b>Fill The Form</b> — Enter your name, roll number and book</li>
+                    <li><b>Submit The Form</b> — Fill out the issue form with your details and submit it.</li>
+                    <li><b>Receive Confirmation</b> — You will receive a confirmation email with the details of your
+                        issued book.</li>
+                    <li><b>Collect & Read</b> — Get it from the library counter and start reading</li>
+                </ol>
+            </div>
+            <div class="form">
+                <form>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your name">
+
+                    <label for="rollno">Roll Number:</label>
+                    <input type="text" id="rollno" name="rollno" required placeholder="Enter your roll number">
+
+                    <label for="class">Class</label>
+                    <select id="class" name="class" required>
+                        <option value="">Select Class</option>
+                        <option value="class11">Class 11</option>
+                        <option value="class12">Class 12</option>
+                        <option value="1st year">1st Year</option>
+                        <option value="2nd year">2nd Year</option>
+                        <option value="3rd year">3rd Year</option>
+                    </select>
+                    <label for="book">Book Name</label>
+                    <input type="text" id="book" list="book-list" placeholder="Search your book...">
+
+                    <datalist id="book-list">
+                        <option value="The Psychology of Money">
+                        <option value="Atomic Habits">
+                        <option value="The Alchemist">
+                        <option value="Sapiens">
+                        <option value="Concepts of Physics">
+                        <option value="Academic Books">
+                        <option value="Biology Class 11">
+                        <option value="Mathematics Class XII">
+                        <option value="Quantitative Aptitude">
+                    </datalist>
+
+                    <label for="date">Issue Date</label>
+                    <input type="date" id="date" name="date" required>
+
+                    <label for="return">Return Date</label>
+                    <input type="date" id="return" name="return" required>
+
+                    <label for="number">Phone Number:</label>
+                    <input type="tel" id="number" name="number" required placeholder="Enter your phone number">
+
+                    <label class="agree">
+                        <input type="checkbox" required>
+                        I agree to return the book within 14 days.
+                    </label>
+                    <button type="submit">Issue Book📚</button>
+                </form>
+            </div>
+            <div class="rules">
+                <p>📌 Borrow for 14 days • Late fine ₹5 per day • Maximum 2 books at a time</p>
+            </div>
+        </section>
+        <section id="contact">
+            <div class="contact">
+                <p>Contact Us</p>
+                <h2>We'd love to hear from you!</h2>
+                <p>If you have any questions, suggestions, or feedback, please feel free to reach out to us. Our team is
+                    always ready to assist you.</p>
+
+                <div class="contact-row">
+                    <div class="contact-info">
+                        <h3>Main Branch Office</h3>
+                        <p>123 Library Street, Book City<br>📍 Gopalganj, Bihar</p>
+                        <p>🕒 Open: 8 AM - 10 PM, Mon-Sun</p>
+                        <p><b>Contact Us At</b></p>
+                        <p>✉️ library@gmail.com</p>
+                        <p>📞 +91 98765 xxxxx</p>
+                    </div>
+                    <div class="map">
+                        <iframe src="https://www.google.com/maps?q=Gopalganj,Bihar&output=embed"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="query">
+                <h3>Have a Question?</h3>
+                <p>Feel free to ask us anything about our services or the books we offer.</p>
+                <div class="query-form">
+                    <form>
+                        <label for="qname">Name:</label>
+                        <input type="text" id="qname" name="qname" required placeholder="Enter your name">
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email">
+
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="4" required
+                            placeholder="Type your message here..."></textarea>
+
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
     </main>
+    <footer>
+        <div class="footer-row">
+        <div class="footer-logo">
+            <img src="./logo.png" alt="logo" height="60">
+            <span>The Reading Room</span>
+        </div>
+
+        <div class="footer-col">
+            <h3>Important Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#books">Books</a>
+            <a href="#issue">Issue Books</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Other Links</h3>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Refund Policy</a>
+            <a href="#">Library Rules</a>
+        </div>
+
+        <div class="footer-col">
+            <h3>Follow Us On</h3>
+            <div class="social">
+                <a href="#">f</a>
+                <a href="#">◎</a>
+                <a href="#">in</a>
+                <a href="#">▶</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="popular">
+        <h4>Popular searches</h4>
+        <p><b>For students:</b> Study library near me · Best library in Gopalganj · Reading room near me · Library for competitive exams · Quiet place to study</p>
+        <p><b>Popular books:</b> Atomic Habits · The Psychology of Money · Sapiens · Concepts of Physics · Quantitative Aptitude · Lucent General Knowledge</p>
+        <p><b>For readers:</b> Fiction books · Non-fiction books · Academic books Class 11 · Academic books Class 12 · NCERT books</p>
+    </div>
+
+    <div class="footer-bottom">
+        <p>Copyright © 2026 The Reading Room. All Rights Reserved.</p>
+    </div>
+    </footer>
 </body>
 
 </html>
